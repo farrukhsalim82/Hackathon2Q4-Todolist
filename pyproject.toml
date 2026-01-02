@@ -1,0 +1,17 @@
+[project]
+name = "todo-cli"
+version = "0.1.0"
+description = "A simple in-memory todo CLI application"
+authors = [
+    {name = "Developer", email = "developer@example.com"}
+]
+dependencies = []
+readme = "README.md"
+requires-python = ">=3.13"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+todo-cli = "src.main:main"
